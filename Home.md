@@ -11,5 +11,12 @@ In controllers.js we need:
 		}
 	}, true);
 
+Note the new parameter "true" at the very end of the $watch method.
+
+Then in index.html we need to change the ng-repeat parameter to track by $index
+
+    <tr ng-repeat="song in songs track by $index">  
+            <!-- track by for persistant localstore in HTML5 -->
+
 
 
