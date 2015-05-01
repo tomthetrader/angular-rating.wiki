@@ -19,4 +19,5 @@ Then in index.html we need to change the ng-repeat parameter to track by $index
             <!-- track by for persistant localstore in HTML5 -->
 
 
-
+All these issues are explained in the comments at the following page:
+http://g00glen00b.be/introduction-angularjs-filter-factory/
